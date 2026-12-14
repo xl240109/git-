@@ -1,0 +1,68 @@
+# ---------- 系统文件 ----------
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+.DS_Store
+._*
+
+# ---------- 编辑器 / IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+~$*
+*.suo
+*.user
+
+# ---------- 日志与临时文件 ----------
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.cache
+.cache/
+
+# ---------- 依赖目录 ----------
+node_modules/
+vendor/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# ---------- 构建产物 ----------
+dist/
+build/
+out/
+target/
+bin/Debug/
+bin/Release/
+obj/
+*.exe
+*.dll
+*.pdb
+*.o
+*.obj
+*.class
+
+# ---------- 环境变量与密钥（不要提交） ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+config.local.*
+
+# ---------- 压缩包与备份 ----------
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.iso
